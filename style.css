@@ -1,0 +1,57 @@
+body {
+    font-family: 'Kanit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fce4ec; /* สีชมพูอ่อนๆ */
+    text-align: center;
+    overflow: hidden; /* ป้องกันปุ่มใหญ่เกินจอ */
+}
+
+.container {
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+img {
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px; /* ระยะห่างระหว่างปุ่ม */
+    justify-content: center;
+    align-items: flex-start; /* ให้ปุ่มขยายขึ้นข้างบน */
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-family: 'Kanit', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+#yes-btn {
+    background-color: #66bb6a; /* สีเขียว */
+    color: white;
+    /* transition พิเศษสำหรับขนาด */
+    transition: transform 0.3s ease, font-size 0.3s ease;
+}
+
+#no-btn {
+    background-color: #f44336; /* สีแดง */
+    color: white;
+}
